@@ -1,0 +1,287 @@
+{
+ "fields": {
+  "equivalent": true,
+  "checked": 16,
+  "pairs": [
+   {
+    "reference": [
+     false,
+     false
+    ],
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": [
+     true,
+     false
+    ],
+    "extracted": 2,
+    "witness": "\""
+   },
+   {
+    "reference": [
+     false,
+     true
+    ],
+    "extracted": 1,
+    "witness": "\\"
+   },
+   {
+    "reference": [
+     true,
+     true
+    ],
+    "extracted": 3,
+    "witness": "\"\\"
+   }
+  ]
+ },
+ "heading": {
+  "equivalent": true,
+  "checked": 16,
+  "pairs": [
+   {
+    "reference": 0,
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": 3,
+    "extracted": 1,
+    "witness": "L"
+   },
+   {
+    "reference": 1,
+    "extracted": 2,
+    "witness": "R"
+   },
+   {
+    "reference": 2,
+    "extracted": 3,
+    "witness": "LL"
+   }
+  ]
+ },
+ "switch": {
+  "equivalent": true,
+  "checked": 24,
+  "pairs": [
+   {
+    "reference": [
+     0,
+     0
+    ],
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": [
+     0,
+     1
+    ],
+    "extracted": 1,
+    "witness": "1"
+   },
+   {
+    "reference": [
+     0,
+     2
+    ],
+    "extracted": 2,
+    "witness": "11"
+   },
+   {
+    "reference": [
+     1,
+     0
+    ],
+    "extracted": 3,
+    "witness": "111"
+   },
+   {
+    "reference": [
+     1,
+     1
+    ],
+    "extracted": 4,
+    "witness": "1110"
+   },
+   {
+    "reference": [
+     1,
+     2
+    ],
+    "extracted": 5,
+    "witness": "11100"
+   }
+  ]
+ },
+ "motif": {
+  "equivalent": true,
+  "checked": 16,
+  "pairs": [
+   {
+    "reference": "",
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": "A",
+    "extracted": 1,
+    "witness": "A"
+   },
+   {
+    "reference": "AB",
+    "extracted": 2,
+    "witness": "AB"
+   },
+   {
+    "reference": "ABA",
+    "extracted": 3,
+    "witness": "ABA"
+   }
+  ]
+ },
+ "vending": {
+  "equivalent": true,
+  "checked": 16,
+  "pairs": [
+   {
+    "reference": 0,
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": 1,
+    "extracted": 1,
+    "witness": "1"
+   },
+   {
+    "reference": 2,
+    "extracted": 2,
+    "witness": "2"
+   },
+   {
+    "reference": 3,
+    "extracted": 3,
+    "witness": "12"
+   }
+  ]
+ },
+ "mystery": {
+  "equivalent": true,
+  "checked": 20,
+  "pairs": [
+   {
+    "reference": 0,
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": 2,
+    "extracted": 1,
+    "witness": "a"
+   },
+   {
+    "reference": 4,
+    "extracted": 3,
+    "witness": "aa"
+   },
+   {
+    "reference": 1,
+    "extracted": 2,
+    "witness": "ab"
+   },
+   {
+    "reference": 3,
+    "extracted": 4,
+    "witness": "aaa"
+   }
+  ]
+ },
+ "depth": {
+  "equivalent": false,
+  "checked": 58,
+  "shortest_counterexample": "((((())))",
+  "expected_code": 3,
+  "actual_code": 0,
+  "pairs": [
+   {
+    "reference": 0,
+    "extracted": 0,
+    "witness": ""
+   },
+   {
+    "reference": 1,
+    "extracted": 1,
+    "witness": "("
+   },
+   {
+    "reference": 2,
+    "extracted": 2,
+    "witness": "(("
+   },
+   {
+    "reference": 3,
+    "extracted": 3,
+    "witness": "((("
+   },
+   {
+    "reference": 4,
+    "extracted": 4,
+    "witness": "(((("
+   },
+   {
+    "reference": 5,
+    "extracted": 4,
+    "witness": "((((("
+   },
+   {
+    "reference": 6,
+    "extracted": 4,
+    "witness": "(((((("
+   },
+   {
+    "reference": 4,
+    "extracted": 3,
+    "witness": "((((()"
+   },
+   {
+    "reference": 7,
+    "extracted": 4,
+    "witness": "((((((("
+   },
+   {
+    "reference": 5,
+    "extracted": 3,
+    "witness": "(((((()"
+   },
+   {
+    "reference": 3,
+    "extracted": 2,
+    "witness": "((((())"
+   },
+   {
+    "reference": 8,
+    "extracted": 4,
+    "witness": "(((((((("
+   },
+   {
+    "reference": 6,
+    "extracted": 3,
+    "witness": "((((((()"
+   },
+   {
+    "reference": 4,
+    "extracted": 2,
+    "witness": "(((((())"
+   },
+   {
+    "reference": 2,
+    "extracted": 1,
+    "witness": "((((()))"
+   }
+  ]
+ }
+}
