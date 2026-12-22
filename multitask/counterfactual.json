@@ -1,0 +1,169 @@
+{
+ "episodes": 128,
+ "length": 64,
+ "tag": 0,
+ "steps": 900,
+ "runs": [
+  {
+   "donor": 0,
+   "discovery": {
+    "depth": 1,
+    "states": 5,
+    "queries": 84,
+    "max_query": 4,
+    "validation": 256,
+    "consistent": true,
+    "scores": [
+     [
+      1,
+      5,
+      256,
+      4096
+     ]
+    ]
+   },
+   "hex": "4d4c5931010404050104080e130d0b090a030f06110c060b0f0e1313",
+   "changed_from_previous": {},
+   "packet_exact": 128
+  },
+  {
+   "donor": 1,
+   "discovery": {
+    "depth": 1,
+    "states": 5,
+    "queries": 84,
+    "max_query": 4,
+    "validation": 256,
+    "consistent": true,
+    "scores": [
+     [
+      1,
+      5,
+      256,
+      4096
+     ]
+    ]
+   },
+   "hex": "4d4c5931010404050708040e0e0413060610050d030d021210090e0b",
+   "changed_from_previous": {
+    "model.embed_tokens.weight": [
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   "packet_exact": 128
+  },
+  {
+   "donor": 2,
+   "discovery": {
+    "depth": 1,
+    "states": 5,
+    "queries": 84,
+    "max_query": 4,
+    "validation": 256,
+    "consistent": true,
+    "scores": [
+     [
+      1,
+      5,
+      256,
+      4096
+     ]
+    ]
+   },
+   "hex": "4d4c5931010404050603080f01100511070f11111000000c130e0a0c",
+   "changed_from_previous": {
+    "model.embed_tokens.weight": [
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   "packet_exact": 128
+  },
+  {
+   "donor": 3,
+   "discovery": {
+    "depth": 1,
+    "states": 5,
+    "queries": 84,
+    "max_query": 4,
+    "validation": 256,
+    "consistent": true,
+    "scores": [
+     [
+      1,
+      5,
+      256,
+      4096
+     ]
+    ]
+   },
+   "hex": "4d4c5931010404050608050f04041106130a0a0809080d0909100104",
+   "changed_from_previous": {
+    "model.embed_tokens.weight": [
+     49,
+     50,
+     51,
+     52
+    ]
+   },
+   "packet_exact": 128
+  }
+ ],
+ "sequences_same": [
+  [
+   128,
+   0,
+   0,
+   0
+  ],
+  [
+   0,
+   128,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   128,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   128
+  ]
+ ],
+ "tokens_same": [
+  [
+   8192,
+   2469,
+   1629,
+   1607
+  ],
+  [
+   2469,
+   8192,
+   1446,
+   2089
+  ],
+  [
+   1629,
+   1446,
+   8192,
+   2273
+  ],
+  [
+   1607,
+   2089,
+   2273,
+   8192
+  ]
+ ]
+}
