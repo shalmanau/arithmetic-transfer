@@ -56,7 +56,7 @@ def export():
         obs.append(row)
     csv_table("fair_scores.csv",obs)
     csv_table("fair_learning.csv",histories)
-    evidence={k:read(k) for k in ['design','timing','prefix','plain','tiny','smol','check','four']}
+    evidence={k:read(k) for k in ['design','timing','prefix','plain','tiny','smol','check','four','frozen']}
     assert len(evidence['timing'])==72 and len(evidence['tiny'])==7
     assert all(r['tokens']==r['total'] for r in evidence['check'].values())
     from circuit import Circuit
