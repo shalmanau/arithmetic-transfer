@@ -1,0 +1,1926 @@
+{
+ "parameters_before": 1006208,
+ "parameters_after": 5370888,
+ "seconds": 0.07642970899996726,
+ "test_sha256": "d55092fadfe0ead276eb3b30665f725463c7ffff6e4501f99331b01ec2d84222",
+ "scores": {
+  "fields": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 4,
+     "symbols": 2638,
+     "size": 3072,
+     "agreement": 4,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 18,
+     "symbols": 2802,
+     "size": 3072,
+     "agreement": 18,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 1,
+     "symbols": 2455,
+     "size": 3072,
+     "agreement": 1,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 77
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 127,
+     "symbols": 8186,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 127,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 127,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6972,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 7420,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6588,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 5,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 238
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 13963,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 14859,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 13176,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 559
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5408,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4143,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5197,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 8064,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 764
+    }
+   }
+  },
+  "heading": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1409,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 5,
+     "symbols": 1867,
+     "size": 3072,
+     "agreement": 5,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 325,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 21,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 75
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 3645,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 4616,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 860,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 49,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 301
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6942,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 8861,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1695,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 111,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 573
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 2103,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 2243,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 713,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 39,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 837
+    }
+   }
+  },
+  "switch": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 60,
+     "symbols": 2429,
+     "size": 3072,
+     "agreement": 60,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 37,
+     "symbols": 2718,
+     "size": 3072,
+     "agreement": 37,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1655,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 11
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 29,
+     "symbols": 6018,
+     "size": 8192,
+     "agreement": 29,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 19,
+     "symbols": 7020,
+     "size": 8192,
+     "agreement": 19,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 4105,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 175
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 12,
+     "symbols": 12003,
+     "size": 16384,
+     "agreement": 12,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 5,
+     "symbols": 14231,
+     "size": 16384,
+     "agreement": 5,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 8068,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 610
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 58,
+     "symbols": 8152,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 58,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 58,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 7382,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 11,
+     "symbols": 7554,
+     "size": 8192,
+     "agreement": 11,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4153,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 5,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 857
+    }
+   }
+  },
+  "motif": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 29,
+     "symbols": 2864,
+     "size": 3072,
+     "agreement": 29,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 127,
+     "symbols": 3071,
+     "size": 3072,
+     "agreement": 127,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 27,
+     "symbols": 2834,
+     "size": 3072,
+     "agreement": 27,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 185
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 23,
+     "symbols": 7594,
+     "size": 8192,
+     "agreement": 23,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 126,
+     "symbols": 8190,
+     "size": 8192,
+     "agreement": 126,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 20,
+     "symbols": 7523,
+     "size": 8192,
+     "agreement": 20,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 509
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 17,
+     "symbols": 15259,
+     "size": 16384,
+     "agreement": 17,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 120,
+     "symbols": 16376,
+     "size": 16384,
+     "agreement": 120,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 11,
+     "symbols": 15096,
+     "size": 16384,
+     "agreement": 11,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 1005
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5989,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5989,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 1018
+    }
+   }
+  },
+  "vending": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 2527,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 59,
+     "symbols": 2980,
+     "size": 3072,
+     "agreement": 59,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1342,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 65,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 70
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6794,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 21,
+     "symbols": 7997,
+     "size": 8192,
+     "agreement": 21,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 3526,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 218,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 188
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 13578,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 6,
+     "symbols": 16021,
+     "size": 16384,
+     "agreement": 6,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 7125,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 348,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 496
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 8128,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 8051,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 452,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 570
+    }
+   }
+  },
+  "mystery": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1704,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 2295,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 638,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 192,
+     "size": 192,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 12,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 34
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 4333,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6027,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 1676,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 512,
+     "size": 512,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 47,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 11
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 16384,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 8666,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 12079,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 3186,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 67,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 254
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 64,
+     "symbols": 8192,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4304,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 6097,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 1600,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 8,
+     "symbols": 1024,
+     "size": 1024,
+     "agreement": 8,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 82,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 130
+    }
+   }
+  },
+  "depth": {
+   "24": {
+    "teacher": {
+     "n": 128,
+     "exact": 128,
+     "symbols": 3072,
+     "size": 3072,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 115,
+     "symbols": 3046,
+     "size": 3072,
+     "agreement": 115,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 115,
+     "symbols": 3046,
+     "size": 3072,
+     "agreement": 115,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 2252,
+     "size": 3072,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 3,
+     "symbols": 2585,
+     "size": 3072,
+     "agreement": 3,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 52,
+     "symbols": 2638,
+     "size": 3072,
+     "agreement": 52,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 6,
+     "symbols": 188,
+     "size": 192,
+     "agreement": 6,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 192,
+     "agreement": 0,
+     "invalid": 192
+    }
+   },
+   "64": {
+    "teacher": {
+     "n": 128,
+     "exact": 91,
+     "symbols": 8101,
+     "size": 8192,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 50,
+     "symbols": 7828,
+     "size": 8192,
+     "agreement": 45,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 50,
+     "symbols": 7828,
+     "size": 8192,
+     "agreement": 45,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 5774,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 6611,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 14,
+     "symbols": 7014,
+     "size": 8192,
+     "agreement": 14,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 2,
+     "symbols": 483,
+     "size": 512,
+     "agreement": 2,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 512,
+     "agreement": 0,
+     "invalid": 512
+    }
+   },
+   "128": {
+    "teacher": {
+     "n": 128,
+     "exact": 26,
+     "symbols": 15793,
+     "size": 16384,
+     "agreement": 128,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 128,
+     "exact": 18,
+     "symbols": 15260,
+     "size": 16384,
+     "agreement": 14,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 128,
+     "exact": 18,
+     "symbols": 15260,
+     "size": 16384,
+     "agreement": 14,
+     "invalid": 0,
+     "packet_exact": 128
+    },
+    "memoryless": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 11171,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 12955,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 128,
+     "exact": 0,
+     "symbols": 13853,
+     "size": 16384,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 967,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 1024
+    }
+   },
+   "challenge": {
+    "teacher": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5299,
+     "size": 8192,
+     "agreement": 64,
+     "invalid": 0
+    },
+    "packet": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5130,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "joint": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 5130,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0,
+     "packet_exact": 64
+    },
+    "memoryless": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4938,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "suffix4": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4015,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "shuffled": {
+     "n": 64,
+     "exact": 0,
+     "symbols": 4352,
+     "size": 8192,
+     "agreement": 0,
+     "invalid": 0
+    },
+    "single": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 692,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 0,
+     "joint_exact": 8
+    },
+    "unmodified": {
+     "n": 8,
+     "exact": 0,
+     "symbols": 0,
+     "size": 1024,
+     "agreement": 0,
+     "invalid": 1013
+    }
+   }
+  }
+ }
+}
