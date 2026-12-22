@@ -62,3 +62,24 @@ for r in results:
     print('RESULT',json.dumps(r))
 Path('bench_results').mkdir(exist_ok=True)
 Path('bench_results/control.json').write_text(json.dumps(results))
+
+# Independent resampling of the same pool. Check all table entries, not only the test cases.
+reference=Path('skill.dec').read_bytes()
+trials=[]
+for seed in range(100):
+    rng=random.Random(seed)
+    samples=[rng.sample([q for q in pool if q[1]==op and len(q[0])==3],64) for op in OPS]
+    for n in [8,16,32,64]:
+        rows={q:pool[q] for block in samples for q in block[:n]}
+        start=perf_counter()
+        packet=export(fit(rows,'poly_robust'))
+        elapsed=perf_counter()-start
+        c=Circuit(packet)
+        correct=all(c.repeat[o]==int(o=='*') and all(
+            c.table[o][10*a+b]==int(value((str(a),o,str(b))))
+            for a in range(10) for b in range(10)) for o in OPS)
+        trials.append([seed,n,packet==reference,correct,elapsed])
+for n in [8,16,32,64]:
+    group=[r for r in trials if r[1]==n]
+    print('RECOVERY',n,sum(r[2] for r in group),sum(r[3] for r in group),np.median([r[4] for r in group]))
+Path('bench_results/recovery.json').write_text(json.dumps(trials))
