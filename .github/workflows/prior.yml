@@ -1,0 +1,35 @@
+name: Matched structural priors for arithmetic distillation
+on:
+  push:
+    branches: [benchmark/lora-distillation]
+    paths: ['bench_prior.py']
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      HF_HUB_DISABLE_XET: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -r requirements.txt
+      - run: lscpu
+      - run: python -u bench_prior.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prior-measurements
+          path: bench_results/*.json
+          if-no-files-found: warn
