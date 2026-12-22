@@ -1,0 +1,43 @@
+{
+ "training": [
+  {
+   "tag": "A",
+   "n": 2284,
+   "before": 1592,
+   "after": 1668,
+   "repeat": 0
+  },
+  {
+   "tag": "B",
+   "n": 2015,
+   "before": 1817,
+   "after": 1817,
+   "repeat": 1
+  },
+  {
+   "tag": "C",
+   "n": 2274,
+   "before": 1997,
+   "after": 1997,
+   "repeat": 0
+  }
+ ],
+ "seconds": 0.6273851979999563,
+ "assessment": {
+  "+": {
+   "n": 1200,
+   "ok": 1200,
+   "control": 0
+  },
+  "-": {
+   "n": 1200,
+   "ok": 1200,
+   "control": 0
+  },
+  "*": {
+   "n": 1200,
+   "ok": 1200,
+   "control": 0
+  }
+ }
+}

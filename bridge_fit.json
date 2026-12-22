@@ -1,0 +1,27 @@
+{
+  "cv": {
+    "equal_null": 249,
+    "equal_plain": 250,
+    "debiased_null": 249,
+    "debiased_plain": 250,
+    "full0.003_null": 239,
+    "full0.003_plain": 249,
+    "share0.003_null": 248,
+    "share0.003_plain": 250,
+    "full0.03_null": 245,
+    "full0.03_plain": 250,
+    "share0.03_null": 249,
+    "share0.03_plain": 251,
+    "full0.3_null": 248,
+    "full0.3_plain": 250,
+    "share0.3_null": 250,
+    "share0.3_plain": 250,
+    "full3.0_null": 249,
+    "full3.0_plain": 250,
+    "share3.0_null": 249,
+    "share3.0_plain": 249
+  },
+  "chosen": "share0.03_plain",
+  "seconds": 1.6130480780000198,
+  "donor_native": 249
+}

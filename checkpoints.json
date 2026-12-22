@@ -1,0 +1,59 @@
+{
+  "dm": {
+    "repo": "Qwen/Qwen2.5-Math-1.5B",
+    "rev": "4a83ca6e4526a4f2da3aa259ec36c259f66b2ab2",
+    "files": {
+      "config.json": "",
+      "model.safetensors": "f7aa8d665ab44d3b461bed742fe93cdcedc15d2e31e50dc372c126e6f720857b",
+      "tokenizer.json": "",
+      "tokenizer_config.json": ""
+    }
+  },
+  "r1": {
+    "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "rev": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "files": {
+      "config.json": "",
+      "model.safetensors": "e6bffe7435d7ddc10fd3b9a9efd429dafbacb1cb17015fb5562664e7532bf86e",
+      "tokenizer.json": "",
+      "tokenizer_config.json": ""
+    }
+  },
+  "r2": {
+    "repo": "Qwen/Qwen2.5-0.5B-Instruct",
+    "rev": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "files": {
+      "config.json": "",
+      "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "tokenizer.json": "",
+      "tokenizer_config.json": ""
+    }
+  },
+  "r3": {
+    "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+    "rev": "31b70e2e869a7173562077fd711b654946d38674",
+    "files": {
+      "config.json": "",
+      "model.safetensors": "f55217be716b6a997b97b9d8d7eb6fad02e00858f5010ec24f64603c3a98a0e8",
+      "tokenizer.json": "",
+      "tokenizer_config.json": ""
+    }
+  },
+  "r12": {
+    "repo": "Qwen/Qwen3-0.6B",
+    "rev": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "files": {
+      "config.json": "",
+      "model.safetensors": "f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b",
+      "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "tokenizer_config.json": ""
+    }
+  },
+  "mbaMis": {
+    "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "rev": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+    "files": {
+      "Mistral-7B-Instruct-v0.3-Q3_K_M.gguf": "145b11df092f04bbecb9fd99e83d1f3d8a6d1e53805682bfba1fe314f306e1d5"
+    }
+  }
+}

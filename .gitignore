@@ -1,0 +1,28 @@
+# Полные веса, локальные наборы и результат установки
+/models/
+/installed-*/
+/installed-*.gguf
+/raw_multi
+/raw_svamp
+/visual/
+/page.png
+/narrow.png
+/web.png
+
+# Локальное окружение и ключи
+.env
+.env.*
+.venv/
+venv/
+**/__pycache__/
+*.py[cod]
+*.log
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+.kaggle/
+kaggle.json
+*.pem
+*.key

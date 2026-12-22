@@ -1,0 +1,89 @@
+{
+ "skill": {
+  "seconds": 2.7177303909998045,
+  "stats": [
+   {
+    "label": "+",
+    "used": 2274,
+    "agree": 1997,
+    "repeat": 0,
+    "smooth": 0,
+    "nonzero": 99
+   },
+   {
+    "label": "-",
+    "used": 2284,
+    "agree": 1668,
+    "repeat": 0,
+    "smooth": 1.0,
+    "nonzero": 90
+   },
+   {
+    "label": "*",
+    "used": 2015,
+    "agree": 1817,
+    "repeat": 1,
+    "smooth": 0,
+    "nonzero": 72
+   }
+  ]
+ },
+ "unsmoothed": {
+  "seconds": 0.6932449700002508,
+  "stats": [
+   {
+    "label": "+",
+    "used": 2274,
+    "agree": 1997,
+    "repeat": 0,
+    "smooth": 0,
+    "nonzero": 99
+   },
+   {
+    "label": "-",
+    "used": 2284,
+    "agree": 1592,
+    "repeat": 0,
+    "smooth": 0,
+    "nonzero": 92
+   },
+   {
+    "label": "*",
+    "used": 2015,
+    "agree": 1817,
+    "repeat": 1,
+    "smooth": 0,
+    "nonzero": 72
+   }
+  ]
+ },
+ "shuffle": {
+  "seconds": 2.8332789389996833,
+  "stats": [
+   {
+    "label": "+",
+    "used": 2274,
+    "agree": 3,
+    "repeat": 0,
+    "smooth": 0,
+    "nonzero": 100
+   },
+   {
+    "label": "-",
+    "used": 2284,
+    "agree": 7,
+    "repeat": 0,
+    "smooth": 0,
+    "nonzero": 100
+   },
+   {
+    "label": "*",
+    "used": 2015,
+    "agree": 2,
+    "repeat": 1,
+    "smooth": 10.0,
+    "nonzero": 100
+   }
+  ]
+ }
+}
