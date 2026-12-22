@@ -1,0 +1,334 @@
+{
+ "parameters_before": 361821120,
+ "parameters_after": 462874074,
+ "install_s": 0.34170834800033845,
+ "peak_install": 3593.15,
+ "text_matches": 135,
+ "text_total": 135,
+ "test_sha256": "d55092fadfe0ead276eb3b30665f725463c7ffff6e4501f99331b01ec2d84222",
+ "scores": {
+  "fields": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 1.3178254490003383
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 3.948163318999832
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 9.474524889999884
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 0,
+    "invalid": 0,
+    "teacher_exact": 0,
+    "packet_exact": 8,
+    "seconds": 10.689223187999687
+   }
+  },
+  "heading": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 1.8471240740000212
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 5.167055052999785
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 10.842878149999706
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 9.87460777699971
+   }
+  },
+  "switch": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 1.7340274670000326
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 4.586449887000072
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 8.939824688999579
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 5,
+    "invalid": 0,
+    "teacher_exact": 5,
+    "packet_exact": 8,
+    "seconds": 8.237269652000123
+   }
+  },
+  "motif": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 1.4726163340001222
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 4.034840167999846
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 9.2610929450002
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 8.886606689000018
+   }
+  },
+  "vending": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 2.173777894000068
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 4.035417733000031
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 9.011641406999843
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 9.042475435000142
+   }
+  },
+  "mystery": {
+   "24": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 192,
+    "size": 192,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 2.0963070969996807
+   },
+   "64": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 512,
+    "size": 512,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 4.6507213429999865
+   },
+   "128": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 8.564910727000097
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 8,
+    "symbols": 1024,
+    "size": 1024,
+    "agreement": 8,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 10.085006238999995
+   }
+  },
+  "depth": {
+   "24": {
+    "n": 8,
+    "exact": 6,
+    "symbols": 188,
+    "size": 192,
+    "agreement": 6,
+    "invalid": 0,
+    "teacher_exact": 8,
+    "packet_exact": 8,
+    "seconds": 1.814199789000213
+   },
+   "64": {
+    "n": 8,
+    "exact": 2,
+    "symbols": 483,
+    "size": 512,
+    "agreement": 2,
+    "invalid": 0,
+    "teacher_exact": 7,
+    "packet_exact": 8,
+    "seconds": 4.397644632000265
+   },
+   "128": {
+    "n": 8,
+    "exact": 0,
+    "symbols": 967,
+    "size": 1024,
+    "agreement": 0,
+    "invalid": 0,
+    "teacher_exact": 0,
+    "packet_exact": 8,
+    "seconds": 9.103375786000015
+   },
+   "challenge": {
+    "n": 8,
+    "exact": 0,
+    "symbols": 692,
+    "size": 1024,
+    "agreement": 0,
+    "invalid": 0,
+    "teacher_exact": 0,
+    "packet_exact": 8,
+    "seconds": 10.626273546999982
+   }
+  }
+ },
+ "peak": 4111.59
+}
