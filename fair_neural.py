@@ -6,7 +6,7 @@ from torch import nn
 import torch.nn.functional as F
 
 torch.set_num_threads(4)
-torch.set_num_interop_threads(1)
+if torch.get_num_interop_threads()!=1: torch.set_num_interop_threads(1)
 clock=time.perf_counter
 def rss():return round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss/1024,2)
 def prefix(k):
